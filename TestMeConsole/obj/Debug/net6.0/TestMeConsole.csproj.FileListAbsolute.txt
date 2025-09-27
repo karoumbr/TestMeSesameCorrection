@@ -1,0 +1,15 @@
+C:\TestMeSesame\TestMeConsole\bin\Debug\net6.0\TestMeConsole.exe
+C:\TestMeSesame\TestMeConsole\bin\Debug\net6.0\TestMeConsole.deps.json
+C:\TestMeSesame\TestMeConsole\bin\Debug\net6.0\TestMeConsole.runtimeconfig.json
+C:\TestMeSesame\TestMeConsole\bin\Debug\net6.0\TestMeConsole.dll
+C:\TestMeSesame\TestMeConsole\bin\Debug\net6.0\TestMeConsole.pdb
+C:\TestMeSesame\TestMeConsole\obj\Debug\net6.0\TestMeConsole.csproj.AssemblyReference.cache
+C:\TestMeSesame\TestMeConsole\obj\Debug\net6.0\TestMeConsole.GeneratedMSBuildEditorConfig.editorconfig
+C:\TestMeSesame\TestMeConsole\obj\Debug\net6.0\TestMeConsole.AssemblyInfoInputs.cache
+C:\TestMeSesame\TestMeConsole\obj\Debug\net6.0\TestMeConsole.AssemblyInfo.cs
+C:\TestMeSesame\TestMeConsole\obj\Debug\net6.0\TestMeConsole.csproj.CoreCompileInputs.cache
+C:\TestMeSesame\TestMeConsole\obj\Debug\net6.0\TestMeConsole.dll
+C:\TestMeSesame\TestMeConsole\obj\Debug\net6.0\refint\TestMeConsole.dll
+C:\TestMeSesame\TestMeConsole\obj\Debug\net6.0\TestMeConsole.pdb
+C:\TestMeSesame\TestMeConsole\obj\Debug\net6.0\TestMeConsole.genruntimeconfig.cache
+C:\TestMeSesame\TestMeConsole\obj\Debug\net6.0\ref\TestMeConsole.dll
